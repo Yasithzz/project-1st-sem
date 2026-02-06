@@ -1,0 +1,10 @@
+
+
+			____________ Summery daily selling items by each customers __________
+
+			NAME				Quantity			Price
+
+			1..Absolut_Blue    		2 * 3000.00			6000.00
+
+			Total							:	6000.00
+			--------------------------------------------------------------------------
